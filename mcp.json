@@ -10,6 +10,8 @@
             "type": "oauth",
             "authorizationUrl": "https://clerk.lexponent.ai/oauth/authorize",
             "tokenUrl": "https://clerk.lexponent.ai/oauth/token",
+            "resource": "https://mcp.lexponent.ai/mcp",
+            "baseScopes": ["openid", "email", "offline_access"],
             "client": {
               "mode": "cimd"
             }
