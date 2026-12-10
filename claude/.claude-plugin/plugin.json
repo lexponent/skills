@@ -8,7 +8,7 @@
   "repository": "https://github.com/lexponent/skills",
   "license": "MIT",
   "keywords": ["legal", "litigation", "court-rules", "local-rules", "statutes", "civil-procedure", "filing-checklist", "citations"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.lexponent.ai/platforms/claude",
   "supportUrl": "https://www.lexponent.ai/support",
   "privacyPolicyUrl": "https://www.lexponent.ai/privacy-policy",
