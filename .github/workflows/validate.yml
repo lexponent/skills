@@ -24,7 +24,9 @@ jobs:
           curl -fsSL --retry 3 -o /tmp/plugin.schema.json https://agent-plugins.org/schemas/1.0.0/plugin.schema.json
           curl -fsSL --retry 3 -o /tmp/mcp.schema.json https://agent-plugins.org/schemas/1.0.0/mcp.schema.json
           npx --yes ajv-cli@5 validate --spec=draft2020 -s /tmp/plugin.schema.json -d plugin.json
-          npx --yes ajv-cli@5 validate --spec=draft2020 -s /tmp/mcp.schema.json -d mcp.json
+          # Host extensions (OpenAI auth) aren't in the Agent Plugins schema; validate the rest of each entry.
+          jq 'del(.mcpServers[].extensions)' mcp.json > /tmp/mcp.portable.json
+          npx --yes ajv-cli@5 validate --spec=draft2020 -s /tmp/mcp.schema.json -d /tmp/mcp.portable.json
 
       - name: Check names, server key and version match
         run: |
