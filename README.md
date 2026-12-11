@@ -78,7 +78,7 @@ Email [support@lexponent.ai](mailto:support@lexponent.ai) or visit [lexponent.ai
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md).
+See [CONTRIBUTING.md](https://github.com/lexponent/skills/blob/main/CONTRIBUTING.md).
 
 ## License
 
